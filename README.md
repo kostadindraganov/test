@@ -24,3 +24,8 @@ The workflow in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on p
 | --- | --- |
 | `README.md` | This file: what the repo is for and how to contribute. |
 | `.github/workflows/ci.yml` | The CI workflow that runs the `check` job on pull requests. |
+| `docs/swarm-review-smoke.md` | A checklist for smoke-testing Swarm pull request reviews. |
+
+## Last updated
+
+This README was last updated on 2026-12-02.
