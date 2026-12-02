@@ -17,3 +17,10 @@ The workflow in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on p
 1. Branch off `main`.
 2. Make your change and open a pull request against `main`.
 3. Wait for the CI check to pass.
+
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `README.md` | This file: what the repo is for and how to contribute. |
+| `.github/workflows/ci.yml` | The CI workflow that runs the `check` job on pull requests. |
