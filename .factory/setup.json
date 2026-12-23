@@ -1,0 +1,7 @@
+{
+  "setup": [],
+  "checks": {
+    "test": "node scripts/test.mjs",
+    "lint": "node scripts/lint.mjs"
+  }
+}
